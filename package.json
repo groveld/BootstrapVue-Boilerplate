@@ -15,7 +15,7 @@
     "moment": "2.31.0",
     "register-service-worker": "1.7.2",
     "vue": "3.5.43",
-    "vue-router": "5.5.1",
+    "vue-router": "5.5.3",
     "vuex": "4.1.0"
   },
   "devDependencies": {
@@ -31,7 +31,7 @@
     "@vue/test-utils": "2.6.0",
     "babel-eslint": "10.1.0",
     "bootstrap": "5.3.9",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-vue": "10.12.1",
     "moment-locales-webpack-plugin": "1.2.0",
